@@ -1,4 +1,6 @@
 kamishibai: "4.0"
+titleScreen:
+  title: 三人の訪問
 controls:
   keymaps:
     production:
@@ -42,3 +44,6 @@ scenes:
                 - Narrator.say: { text: 贈り物, seconds: 1.5, styles: [Dialogue], waitFor: advance }
               else:
                 - Narrator.say: { text: 何もなし, seconds: 1.5, styles: [Dialogue], waitFor: advance }
+
+  return-to-title:
+    - broadcastMessageAndWait: kamishibaiReturnToTitle

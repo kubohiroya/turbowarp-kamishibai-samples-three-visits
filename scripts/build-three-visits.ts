@@ -1,3 +1,4 @@
+import {installReturnToTitle} from './install-return-to-title.ts';
 import {simplifyPublishedDsl4Blocks} from './simplify-published-dsl4-blocks.ts';
 import {strFromU8, strToU8, unzipSync, zipSync} from 'fflate';
 import assert from 'node:assert/strict';
@@ -107,7 +108,7 @@ export async function buildThreeVisits({
     });
   try {
     const actorBasePath = path.join(temporary, 'actor-base.sb3');
-    await writeFile(actorBasePath, await createThreeVisitsActorBase(base));
+    await writeFile(actorBasePath, installReturnToTitle(await createThreeVisitsActorBase(base)));
     const yamlName = 'three-visits-4.0.sb3';
     const blocksName = 'three-visits-blocks-4.0.sb3';
     run(['validate-dsl4', '--input', path.join(storyRoot, 'main.k4.yml')]);
