@@ -4,9 +4,9 @@
   "files": [
     {
       "path": "stories/three-visits/three-visits-4.0.sb3",
-      "size": 1462336,
-      "sha256": "2cb70b372269edfc6f8f82a2ea98f09e9a9f2e56fde121b6a0a8d0f957d962ed",
-      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits/releases/download/sb3-20261202-ed290227/three-visits-4.0.sb3",
+      "size": 1462594,
+      "sha256": "567456d180cd4c5804316eb4636f58d75ed86068fd1acd353d8b38d3a1f4badf",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits/releases/download/sb3-20261203-97c84e18/three-visits-4.0.sb3",
       "runtime": {
         "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
         "version": "4.0.74",
@@ -15,9 +15,9 @@
     },
     {
       "path": "stories/three-visits/three-visits-blocks-4.0.sb3",
-      "size": 1651380,
-      "sha256": "7f7a14c863a9689c16601022ea07080f7055ad6a8ba6f051e4876ae742459040",
-      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits/releases/download/sb3-20261202-ed290227/three-visits-blocks-4.0.sb3",
+      "size": 1652045,
+      "sha256": "0343dd36de6bb7b7bd52e9b4b31da0b959d23e4101022a1760469caeea496244",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits/releases/download/sb3-20261203-97c84e18/three-visits-blocks-4.0.sb3",
       "runtime": {
         "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
         "version": "4.0.74",

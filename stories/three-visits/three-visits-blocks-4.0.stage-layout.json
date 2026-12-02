@@ -4,11 +4,15 @@
   "scripts": {
     "dsl4SourceHat": {
       "x": 48,
-      "y": 552
+      "y": 736
     },
     "embedded-yaml-root": {
       "x": 48,
       "y": 64
+    },
+    "kamishibaiReturnToTitleHat": {
+      "x": 48,
+      "y": 552
     },
     "titleFlag": {
       "x": 48,
