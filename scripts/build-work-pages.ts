@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {copyFile, mkdir, readFile, rm, stat, writeFile} from 'node:fs/promises';
 import path from 'node:path';
 
+import {retainPreviousPages} from './retain-pages.ts';
 import {projectRoot, readAppRelease} from './app-dependency.ts';
 
 import {buildThreeVisits} from './build-three-visits.ts';
@@ -47,3 +48,5 @@ for (const [html, directory] of [[storyHtml, story], [details, pages]] as const)
     assert((await stat(target)).isFile(), `Missing public file ${relative}`);
   }
 }
+
+await retainPreviousPages(projectRoot, pages);
