@@ -1,9 +1,9 @@
 {
   "title": "三人の訪問",
   "story": "three-visits",
-  "edition": "editions/app-4.0.74-afe1562",
-  "publicUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-three-visits/editions/app-4.0.74-afe1562/stories/three-visits/",
-  "samplesSourceCommit": "7995ebb3076bc4fd56af0029bf374ebe0055f5e2",
-  "appVersion": "4.0.74",
-  "workSourceCommit": "afe15625692a11d20ed4c16897c4af77aa9900f6"
+  "edition": "editions/app-4.0.86-aae3937",
+  "publicUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-three-visits/editions/app-4.0.86-aae3937/stories/three-visits/",
+  "samplesSourceCommit": "9b1a5a421eb7ea7acac58d29c62ec20c2b93b0bf",
+  "appVersion": "4.0.86",
+  "workSourceCommit": "aae39371b863491fd98e2abd3d955af8fbd13f1b"
 }
