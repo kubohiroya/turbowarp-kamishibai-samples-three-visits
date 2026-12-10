@@ -1,6 +1,12 @@
 kamishibai: "4.0"
 titleScreen:
   title: 三人の訪問
+  scriptLicense: MPL-2.0
+  credits:
+    - title: 背景・語り手のイラスト
+      author: Hiroya Kubo
+      license: MPL-2.0
+      licenseUrl: https://www.mozilla.org/MPL/2.0/
 controls:
   keymaps:
     production:

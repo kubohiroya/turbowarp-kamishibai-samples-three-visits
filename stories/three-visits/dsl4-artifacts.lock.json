@@ -2,23 +2,23 @@
   "formatVersion": 1,
   "runtime": {
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
-    "version": "4.0.74",
-    "commit": "cab5b44368f9b12947e64ec3eaab94c9a21cde49",
-    "basePath": "app-base/kamishibai-4.0.74.sb3",
-    "baseSourceIdentity": "sha256:f9a7a40bf83cfde66b962938bf5d53880d7c4dc202a8fdcaac1369ca185f28e4",
-    "baseSize": 1646118,
-    "baseSha256": "47bf3fbecedb5f160c407c52286fc625564d7efa75d90014b83a044e56bc9f5c"
+    "version": "4.0.86",
+    "commit": "ae3378e73393cee309b3a1debf1188b993609dac",
+    "basePath": "app-base/kamishibai-4.0.86.sb3",
+    "baseSourceIdentity": "sha256:3710f6a885743b5df0b3ecf1bca2b695e809f406d28e62591b8ec96fa2bb7322",
+    "baseSize": 1756439,
+    "baseSha256": "318cc7b53ae3134b767fe4d0d6f7f7c0a1435f662aa89fd553a36b7f6b94a8bd"
   },
   "builder": {
     "package": "@kubohiroya/turbowarp-kamishibai-app",
-    "version": "4.0.74",
-    "commit": "cab5b44368f9b12947e64ec3eaab94c9a21cde49"
+    "version": "4.0.86",
+    "commit": "ae3378e73393cee309b3a1debf1188b993609dac"
   },
   "sources": [
     {
       "path": "main.k4.yml",
-      "size": 1505,
-      "sha256": "32ff7bf57f2d8b7f99ad2c3f62679e47ef4dd220e0103465816250224c3dd291"
+      "size": 1688,
+      "sha256": "8185ed2a9d7cb834a3edf7dd3e256639f574e84197453e54408cc947671bad88"
     },
     {
       "path": "narrator.svg",
@@ -44,13 +44,13 @@
   "outputs": {
     "yaml": {
       "path": "three-visits-4.0.sb3",
-      "size": 1462594,
-      "sha256": "567456d180cd4c5804316eb4636f58d75ed86068fd1acd353d8b38d3a1f4badf"
+      "size": 1567315,
+      "sha256": "4ffa2aa660619d3637a2eada01fd1c92252e617b89df0edbabe2c413de522a97"
     },
     "blocks": {
       "path": "three-visits-blocks-4.0.sb3",
-      "size": 1652045,
-      "sha256": "0343dd36de6bb7b7bd52e9b4b31da0b959d23e4101022a1760469caeea496244"
+      "size": 1762126,
+      "sha256": "83bbb469c4e62c4ce80c72e0749c204a935ff558eaa3d3875195bfd798d17192"
     }
   },
   "web": {
@@ -59,14 +59,14 @@
     "input": {
       "profile": "dsl4-offline",
       "path": "three-visits-4.0.sb3",
-      "size": 1462594,
-      "sha256": "567456d180cd4c5804316eb4636f58d75ed86068fd1acd353d8b38d3a1f4badf"
+      "size": 1567315,
+      "sha256": "4ffa2aa660619d3637a2eada01fd1c92252e617b89df0edbabe2c413de522a97"
     },
     "output": {
       "path": "web-4.0/index.html",
       "contentType": "text/html",
-      "size": 8122564,
-      "sha256": "a4f03724b5311537f306d09950a16c01b0e6a1d8d70b7b60fed5ff42d52b89bc"
+      "size": 8552334,
+      "sha256": "ec352f5848a4a672abcec3d5b82005235f5272987bcca515844137434eda288b"
     },
     "packager": {
       "package": "@turbowarp/packager",
@@ -87,7 +87,7 @@
         {
           "id": "kubohiroyakamishibai4",
           "source": "input-sb3-data-url",
-          "sha256": "cfd132c1d12faa82c713f848009cd49667fc18f60283b41b53b2822874fc5db7"
+          "sha256": "c3d04081c1f4da165d5658662c49e6e896d9051a6cbc13bab50912d788aeec75"
         }
       ],
       "scratchRender": {
@@ -118,14 +118,14 @@
     "input": {
       "profile": "dsl4-offline",
       "path": "three-visits-blocks-4.0.sb3",
-      "size": 1652045,
-      "sha256": "0343dd36de6bb7b7bd52e9b4b31da0b959d23e4101022a1760469caeea496244"
+      "size": 1762126,
+      "sha256": "83bbb469c4e62c4ce80c72e0749c204a935ff558eaa3d3875195bfd798d17192"
     },
     "output": {
       "path": "web-blocks-4.0/index.html",
       "contentType": "text/html",
-      "size": 9064450,
-      "sha256": "b0cc01e10fb114592eda41a4b0cd93fa8e4ba56ac86e663afc8f7a7ca185f213"
+      "size": 9524087,
+      "sha256": "e6dff72eb4a90a76a66b5afe5f72061d3dd44babad385f9eb09f3e23e57d79b9"
     },
     "packager": {
       "package": "@turbowarp/packager",
@@ -146,7 +146,7 @@
         {
           "id": "kubohiroyakamishibai4",
           "source": "input-sb3-data-url",
-          "sha256": "30ff6a6cebe7770f24b5c115bd02d6543cf1378183e808462e6553a8b524d351"
+          "sha256": "4f93aa5fc57283c087de21df3adcc432dd142a2bdb87d273c64c5df9bb6000ff"
         }
       ],
       "scratchRender": {
