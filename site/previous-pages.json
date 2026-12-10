@@ -16,5 +16,11 @@
     "ref": "legacy/pages-app-4.0.74-279d2c1",
     "commit": "5d1b7a780bb6134be04f923e358f8e362303d8a9",
     "edition": "editions/app-4.0.74-279d2c1"
+  },
+  {
+    "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits.git",
+    "ref": "legacy/pages-app-4.0.74-afe1562",
+    "commit": "83c547cf0746683c57a30bbcb27ada0d30224431",
+    "edition": "editions/app-4.0.74-afe1562"
   }
 ]
