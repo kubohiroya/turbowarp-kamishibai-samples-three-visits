@@ -1,0 +1,174 @@
+{
+  "formatVersion": 1,
+  "runtime": {
+    "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
+    "version": "4.0.88",
+    "commit": "1e8ff47310dc2a336443c3a3c6b0507a8994ace1",
+    "basePath": "app-base/kamishibai-4.0.88.sb3",
+    "baseSourceIdentity": "sha256:071121c38709f350b450a8dcc44bc0e890b150d72289d07a97b680c880eb704b",
+    "baseSize": 1770864,
+    "baseSha256": "c19f0754949839ca5c6626d123dede75dbfd28f2516b1271fa13385cdc5adec0"
+  },
+  "builder": {
+    "package": "@kubohiroya/turbowarp-kamishibai-app",
+    "version": "4.0.88",
+    "commit": "1e8ff47310dc2a336443c3a3c6b0507a8994ace1"
+  },
+  "sources": [
+    {
+      "path": "main.k4.yml",
+      "size": 1688,
+      "sha256": "8185ed2a9d7cb834a3edf7dd3e256639f574e84197453e54408cc947671bad88"
+    },
+    {
+      "path": "narrator.svg",
+      "size": 459,
+      "sha256": "608e4e7594d03ccae68bfb3b1be4ab3e354d78a85643696063100264542ad2ec"
+    },
+    {
+      "path": "instructions.svg",
+      "size": 515,
+      "sha256": "8331606b20e80d50ad729fb035bf808834839f090c6c3fcf71a5369bd59a9544"
+    },
+    {
+      "path": "next-a.svg",
+      "size": 130,
+      "sha256": "7cbeacd1a0ed3fd9d95e46afd1a7fb7fa47ebadd02095ecdcfd13b9b86bd4f4a"
+    },
+    {
+      "path": "next-b.svg",
+      "size": 130,
+      "sha256": "826b0cf1aa3d07eac2aed52f9a1f748c5471a2b2554b3a94f8dbf3f94346178b"
+    }
+  ],
+  "outputs": {
+    "yaml": {
+      "path": "three-visits-4.0.sb3",
+      "size": 1580989,
+      "sha256": "1d345b789c19ae4cddf7ac105229794e4caf4fcfba6efd993d74acc7ba9e32f7"
+    },
+    "blocks": {
+      "path": "three-visits-blocks-4.0.sb3",
+      "size": 1776757,
+      "sha256": "ba162c79bb503a98d6ea452bce73d7c1643f4042e73e0b28c2e8999dda61ec91"
+    }
+  },
+  "web": {
+    "enabled": true,
+    "publicPath": "web-4.0/",
+    "input": {
+      "profile": "dsl4-offline",
+      "path": "three-visits-4.0.sb3",
+      "size": 1580989,
+      "sha256": "1d345b789c19ae4cddf7ac105229794e4caf4fcfba6efd993d74acc7ba9e32f7"
+    },
+    "output": {
+      "path": "web-4.0/index.html",
+      "contentType": "text/html",
+      "size": 8611153,
+      "sha256": "f4a79ea000eab37fccfe80b6ef8c6562563ba777eccf509345e7fae50e06bda4"
+    },
+    "packager": {
+      "package": "@turbowarp/packager",
+      "version": "3.13.0",
+      "options": {
+        "target": "html",
+        "autoplay": true,
+        "app": {
+          "windowTitle": "三人の訪問 | TurboWarp紙芝居"
+        },
+        "cloudVariables": {
+          "mode": "disabled"
+        },
+        "bakeExtensions": true,
+        "packagedRuntime": false
+      },
+      "projectExtensions": [
+        {
+          "id": "kubohiroyakamishibai4",
+          "source": "input-sb3-data-url",
+          "sha256": "2252acfd1aef790b1a2247ea7a4362eb63de7049bf7c247fbc28f18d69803a3d"
+        }
+      ],
+      "scratchRender": {
+        "repository": "kubohiroya/scratch-render",
+        "commit": "1fa6cc7d23e12aabf8db16e8e3ce400538f44165",
+        "upstreamPullRequest": 21,
+        "readbackContext": "willReadFrequently"
+      }
+    },
+    "scriptMode": "embedded",
+    "assets": "embedded-project",
+    "audioUnlock": {
+      "enabled": false,
+      "events": [],
+      "lifecycleEvents": [],
+      "verification": null
+    },
+    "allowedOnlineDependencies": [],
+    "runtimeCapabilities": [],
+    "reproducibility": {
+      "runs": 2,
+      "identical": true
+    }
+  },
+  "blocksWeb": {
+    "enabled": true,
+    "publicPath": "web-blocks-4.0/",
+    "input": {
+      "profile": "dsl4-offline",
+      "path": "three-visits-blocks-4.0.sb3",
+      "size": 1776757,
+      "sha256": "ba162c79bb503a98d6ea452bce73d7c1643f4042e73e0b28c2e8999dda61ec91"
+    },
+    "output": {
+      "path": "web-blocks-4.0/index.html",
+      "contentType": "text/html",
+      "size": 9592207,
+      "sha256": "fe19a69522da5884b226587dce081661de372bc139a2d5b85262c7c654ed3be0"
+    },
+    "packager": {
+      "package": "@turbowarp/packager",
+      "version": "3.13.0",
+      "options": {
+        "target": "html",
+        "autoplay": true,
+        "app": {
+          "windowTitle": "三人の訪問 | TurboWarp紙芝居"
+        },
+        "cloudVariables": {
+          "mode": "disabled"
+        },
+        "bakeExtensions": true,
+        "packagedRuntime": false
+      },
+      "projectExtensions": [
+        {
+          "id": "kubohiroyakamishibai4",
+          "source": "input-sb3-data-url",
+          "sha256": "e3abb4c767a210eecef3949f6fd1dec897cbdd1d39a3a05789eae0e6fefebdcf"
+        }
+      ],
+      "scratchRender": {
+        "repository": "kubohiroya/scratch-render",
+        "commit": "1fa6cc7d23e12aabf8db16e8e3ce400538f44165",
+        "upstreamPullRequest": 21,
+        "readbackContext": "willReadFrequently"
+      }
+    },
+    "scriptMode": "embedded",
+    "assets": "embedded-project",
+    "audioUnlock": {
+      "enabled": false,
+      "events": [],
+      "lifecycleEvents": [],
+      "verification": null
+    },
+    "allowedOnlineDependencies": [],
+    "runtimeCapabilities": [],
+    "reproducibility": {
+      "runs": 2,
+      "identical": true
+    }
+  }
+}

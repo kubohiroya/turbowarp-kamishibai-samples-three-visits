@@ -1,0 +1,93 @@
+{
+  "edition": "editions/app-4.0.88-96c85b5",
+  "files": {
+    "LICENSE": {
+      "size": 16726,
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+    },
+    "favicon.png": {
+      "size": 9624,
+      "sha256": "d60f222ed9bb0f52377810b4345e4817c81f90758c167af7084c0c3d3b51782c"
+    },
+    "publication.json": {
+      "size": 404,
+      "sha256": "b61c2076b7bb908508d7068dfa3df6062d48b8baeea8bd376a46296cd1ea2038"
+    },
+    "site-shell.css": {
+      "size": 10684,
+      "sha256": "d5d0ec8827a07644df4c1155bdbbad6100363699eaca3cc13fcd7a74a00fb69c"
+    },
+    "stories/three-visits/LICENSES.md": {
+      "size": 326,
+      "sha256": "a74eae46e88c2dc265c9dd2b030ff9274f41870e4dff50e2d6427f8c1324a2a0"
+    },
+    "stories/three-visits/README.md": {
+      "size": 2693,
+      "sha256": "5b74f6e4281e29eea1a605ac9938dcc6f5cb39c74ed4191c45f49d36c59f14ba"
+    },
+    "stories/three-visits/card-scenes/01.webp": {
+      "size": 7154,
+      "sha256": "17852f03c71fbaa065f313cc1bc305573c730a9124d38709d2743a5a711f75ab"
+    },
+    "stories/three-visits/card-scenes/02.webp": {
+      "size": 4036,
+      "sha256": "9d1777540ff446eb6a6135d53b00ff1e0b83bdc57343f66536bf0cf158f8c999"
+    },
+    "stories/three-visits/card-scenes/03.webp": {
+      "size": 4414,
+      "sha256": "7cbed0c7d46b09a8c2ba2f1371e6f92659a045d19e0d85560ab51e7a43761f1d"
+    },
+    "stories/three-visits/card-scenes/04.webp": {
+      "size": 4434,
+      "sha256": "d207cf20185023ac3d47d1ee1552dfae22a2b47cc6be2b91931f2b4a2057e1a3"
+    },
+    "stories/three-visits/card-scenes.gif": {
+      "size": 23729,
+      "sha256": "fdb4f352e99f88f9fee10ee2f7b99964de380c08fb2b2e0056d746474c21eaa4"
+    },
+    "stories/three-visits/dsl4-artifacts.lock.json": {
+      "size": 5053,
+      "sha256": "24feab93b07916ff8517b2abc821ca9d5e1c106cf1d54a133bee1d5bc6bf6317"
+    },
+    "stories/three-visits/index.html": {
+      "size": 7155,
+      "sha256": "a5415e69b1861625919c9f679fa91427a619e5aeea694074122efc602f9b0061"
+    },
+    "stories/three-visits/instructions.svg": {
+      "size": 515,
+      "sha256": "8331606b20e80d50ad729fb035bf808834839f090c6c3fcf71a5369bd59a9544"
+    },
+    "stories/three-visits/main.k4.yml": {
+      "size": 1688,
+      "sha256": "8185ed2a9d7cb834a3edf7dd3e256639f574e84197453e54408cc947671bad88"
+    },
+    "stories/three-visits/narrator.svg": {
+      "size": 459,
+      "sha256": "608e4e7594d03ccae68bfb3b1be4ab3e354d78a85643696063100264542ad2ec"
+    },
+    "stories/three-visits/next-a.svg": {
+      "size": 130,
+      "sha256": "7cbeacd1a0ed3fd9d95e46afd1a7fb7fa47ebadd02095ecdcfd13b9b86bd4f4a"
+    },
+    "stories/three-visits/next-b.svg": {
+      "size": 130,
+      "sha256": "826b0cf1aa3d07eac2aed52f9a1f748c5471a2b2554b3a94f8dbf3f94346178b"
+    },
+    "stories/three-visits/three-visits-4.0.sb3": {
+      "size": 1580989,
+      "sha256": "1d345b789c19ae4cddf7ac105229794e4caf4fcfba6efd993d74acc7ba9e32f7"
+    },
+    "stories/three-visits/three-visits-blocks-4.0.sb3": {
+      "size": 1776757,
+      "sha256": "ba162c79bb503a98d6ea452bce73d7c1643f4042e73e0b28c2e8999dda61ec91"
+    },
+    "stories/three-visits/web-4.0/index.html": {
+      "size": 8611153,
+      "sha256": "f4a79ea000eab37fccfe80b6ef8c6562563ba777eccf509345e7fae50e06bda4"
+    },
+    "stories/three-visits/web-blocks-4.0/index.html": {
+      "size": 9592207,
+      "sha256": "fe19a69522da5884b226587dce081661de372bc139a2d5b85262c7c654ed3be0"
+    }
+  }
+}
