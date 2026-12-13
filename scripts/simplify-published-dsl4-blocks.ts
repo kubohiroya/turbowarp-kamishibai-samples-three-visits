@@ -162,6 +162,8 @@ async function simplifyNativeAssets(
   const oldCover = normalize(original).cover;
   let materialized = 0;
   for (const [id, bytes] of files) {
+    // Keep file assets when native slots would introduce an implicit cover.
+    if (source.cover === undefined && !oldCover) continue;
     const asset = record(record(source.assets)[id]);
     const target = projectTarget(project, asset, id);
     const key = asset.kind === 'sound' ? 'sounds' : 'costumes';
