@@ -3,36 +3,73 @@
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits.git",
     "ref": "legacy/pages-samples-d316974",
     "commit": "0efcbfd9b2d71c1e015066b6c80ca5fbdde376a2",
-    "edition": "editions/samples-d316974"
+    "edition": "editions/samples-d316974",
+    "archive": {
+      "name": "pages-samples-d316974.zip",
+      "size": 10811281,
+      "sha256": "5ad1a5e320bcc1686144e1cdcf50224e0f2c9de5289799a7bd9504e70a28a7b1",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits/releases/download/pages-20261217-acad2213/pages-samples-d316974.zip"
+    }
   },
   {
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits.git",
     "ref": "legacy/pages-samples-7995ebb",
     "commit": "b21b6bf87713711aa79f253428879c1cd63123ac",
-    "edition": "editions/samples-7995ebb"
+    "edition": "editions/samples-7995ebb",
+    "archive": {
+      "name": "pages-samples-7995ebb.zip",
+      "size": 10811294,
+      "sha256": "d637c4e7173f631a791bd1d756f881dd5a63d736a82349a23062913948a015be",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits/releases/download/pages-20261217-acad2213/pages-samples-7995ebb.zip"
+    }
   },
   {
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits.git",
     "ref": "legacy/pages-app-4.0.74-279d2c1",
     "commit": "5d1b7a780bb6134be04f923e358f8e362303d8a9",
-    "edition": "editions/app-4.0.74-279d2c1"
+    "edition": "editions/app-4.0.74-279d2c1",
+    "archive": {
+      "name": "pages-app-4.0.74-279d2c1.zip",
+      "size": 10832153,
+      "sha256": "20f10cc1136fa2b51454b3838ae941770d0ebc52bee866f0b23d91dc6d0b3565",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits/releases/download/pages-20261217-acad2213/pages-app-4.0.74-279d2c1.zip"
+    }
   },
   {
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits.git",
     "ref": "legacy/pages-app-4.0.74-afe1562",
     "commit": "83c547cf0746683c57a30bbcb27ada0d30224431",
-    "edition": "editions/app-4.0.74-afe1562"
+    "edition": "editions/app-4.0.74-afe1562",
+    "retainUrl": true,
+    "archive": {
+      "name": "pages-app-4.0.74-afe1562.zip",
+      "size": 10833867,
+      "sha256": "42468629488fb637325d70f700c2ccbc1ca8c6b80a68f0cc59ec60cfbd22180f",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits/releases/download/pages-20261217-acad2213/pages-app-4.0.74-afe1562.zip"
+    }
   },
   {
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits.git",
     "ref": "legacy/pages-app-4.0.86-aae3937",
     "commit": "d06162ac9b3708eea717e3cc4767f781008f5e8b",
-    "edition": "editions/app-4.0.86-aae3937"
+    "edition": "editions/app-4.0.86-aae3937",
+    "archive": {
+      "name": "pages-app-4.0.86-aae3937.zip",
+      "size": 11465778,
+      "sha256": "4352c83c34ca9ad6c995d635f48773c7db26ca871e00f98185f112943190ec5d",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits/releases/download/pages-20261217-acad2213/pages-app-4.0.86-aae3937.zip"
+    }
   },
   {
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits.git",
     "ref": "legacy/pages-app-4.0.88-96c85b5",
     "commit": "61dde67fa49acf74a4a9afadd43d42c3fd565ca5",
-    "edition": "editions/app-4.0.88-96c85b5"
+    "edition": "editions/app-4.0.88-96c85b5",
+    "archive": {
+      "name": "pages-app-4.0.88-96c85b5.zip",
+      "size": 11550489,
+      "sha256": "da0d9f4e8451a9b126f9b6caf2cc43cd4f3cbb436f8e4cb6158c3f84ec5c5148",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-three-visits/releases/download/pages-20261217-acad2213/pages-app-4.0.88-96c85b5.zip"
+    }
   }
 ]

@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import {copyFile, mkdir, readFile, rm, stat, writeFile} from 'node:fs/promises';
 import path from 'node:path';
 
+import {publishEditionPages, renderEditionHistory} from './edition-pages.ts';
+import {readPreviousEditions} from './previous-pages.ts';
 import {retainPreviousPages} from './retain-pages.ts';
 import {projectRoot, readAppRelease} from './app-dependency.ts';
 
@@ -24,11 +26,14 @@ assert.equal(
 );
 assert(new URL(publish.publicUrl).pathname.endsWith(`/${publish.edition}/stories/${publish.story}/`));
 
+const previousEditions = await readPreviousEditions(projectRoot);
 const pages = path.join(projectRoot, 'dist/pages');
 const edition = path.join(pages, publish.edition);
 const story = path.join(edition, 'stories', publish.story);
 const details = (await readFile(path.join(site, 'details.html'), 'utf8'))
   .replaceAll('{{edition}}', publish.edition)
+  .replaceAll('{{editionPath}}', path.posix.basename(publish.edition) + '/')
+  .replaceAll('{{previousEditions}}', renderEditionHistory(previousEditions))
   .replaceAll('{{storyPath}}', `${publish.edition}/stories/${publish.story}/`)
   .replaceAll('{{encodedWorkUrl}}', encodeURIComponent(publish.publicUrl))
   .replaceAll('{{appVersion}}', (await readAppRelease()).version);
@@ -57,6 +62,9 @@ await Promise.all([
   writeFile(path.join(pages, 'index.html'), details),
 ]);
 
+await retainPreviousPages(projectRoot, pages);
+await publishEditionPages(pages, publish, previousEditions, 'web-4.0/index.html');
+
 for (const [html, directory] of [[storyHtml, story], [details, pages]] as const) {
   for (const match of html.matchAll(/(?:href|src|srcset)="([a-z0-9./-]+)"/giu)) {
     const relative = match[1]!;
@@ -65,4 +73,3 @@ for (const [html, directory] of [[storyHtml, story], [details, pages]] as const)
   }
 }
 
-await retainPreviousPages(projectRoot, pages);
